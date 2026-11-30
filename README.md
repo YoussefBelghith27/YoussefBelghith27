@@ -114,6 +114,17 @@ const youssef = {
 <img src="https://img.shields.io/badge/Cloudflare_Tunnel-0D1117?style=flat-square&logo=cloudflare&logoColor=00D4FF" />
 <img src="https://img.shields.io/badge/M365_Copilot-0D1117?style=flat-square&logo=microsoft&logoColor=00D4FF" />
 
+**📡 IoT & Data Center**
+<br/>
+<img src="https://img.shields.io/badge/MQTT-0D1117?style=flat-square&logo=mqtt&logoColor=00D4FF" />
+<img src="https://img.shields.io/badge/CoAP-0D1117?style=flat-square&logoColor=00D4FF" />
+<img src="https://img.shields.io/badge/LoRaWAN-0D1117?style=flat-square&logo=lora&logoColor=00D4FF" />
+<img src="https://img.shields.io/badge/Sigfox_·_NB--IoT-0D1117?style=flat-square&logoColor=00D4FF" />
+<img src="https://img.shields.io/badge/6LoWPAN_·_Zigbee_·_BLE-0D1117?style=flat-square&logoColor=00D4FF" />
+<img src="https://img.shields.io/badge/oneM2M-0D1117?style=flat-square&logoColor=00D4FF" />
+<img src="https://img.shields.io/badge/Raspberry_Pi_·_Arduino-0D1117?style=flat-square&logo=raspberrypi&logoColor=00D4FF" />
+<img src="https://img.shields.io/badge/Data_Center_·_SDDC-0D1117?style=flat-square&logoColor=00D4FF" />
+
 **📊 Data**
 <br/>
 <img src="https://img.shields.io/badge/Hadoop-0D1117?style=flat-square&logo=apachehadoop&logoColor=00D4FF" />
