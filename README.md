@@ -1,11 +1,11 @@
 <!-- ═══════════════════════  BANNER  ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,100:1F6FEB&height=180&section=header&text=Youssef%20Belghith&fontSize=50&fontColor=0D1117&fontAlignY=38" alt="Youssef Belghith banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070D,45:2E1065,100:1E3A8A&height=190&section=header&text=Youssef%20Belghith&fontSize=50&fontColor=E0E7FF&animation=fadeIn&fontAlignY=38" alt="Youssef Belghith banner" />
 </p>
 
 <p align="center">
   <a href="https://github.com/YoussefBelghith27">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF9C&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+Network+%26+Security+Engineer;Pentest+%C2%B7+SOC+%C2%B7+Network+Security;Also+into+Cloud%2C+SDN+%26+Big+Data;Open+to+a+PFE+internship+%E2%80%94+Feb+2027+(4+months)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+Network+%26+Security+Engineer;Pentest+%C2%B7+SOC+%C2%B7+Network+Security;Also+into+Cloud%2C+SDN+%26+Big+Data;Open+to+a+PFE+internship+%E2%80%94+Feb+2027+(4+months)" alt="Typing SVG" />
   </a>
 </p>
 
@@ -56,8 +56,8 @@ const youssef = {
 
 <p align="center">
   <a href="https://www.linkedin.com/in/youssef-belghith-"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=1F6FEB" alt="LinkedIn" /></a>
-  <a href="mailto:youssefbelghith752@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF9C" alt="Email" /></a>
-  <a href="https://github.com/YoussefBelghith27"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C" alt="GitHub" /></a>
+  <a href="mailto:youssefbelghith752@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=8B5CF6" alt="Email" /></a>
+  <a href="https://github.com/YoussefBelghith27"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=8B5CF6" alt="GitHub" /></a>
 </p>
 
 ---
@@ -70,20 +70,20 @@ const youssef = {
 
 **🛡️ Offensive & defensive security**
 <br/>
-<img src="https://img.shields.io/badge/Nmap-0D1117?style=flat-square&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Wireshark-0D1117?style=flat-square&logo=wireshark&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Metasploit-0D1117?style=flat-square&logo=metasploit&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Burp_Suite-0D1117?style=flat-square&logo=burpsuite&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Nessus-0D1117?style=flat-square&logo=tenable&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Hydra-0D1117?style=flat-square&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/BloodHound-0D1117?style=flat-square&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Responder-0D1117?style=flat-square&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/CrackMapExec-0D1117?style=flat-square&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Cisco_ASA-0D1117?style=flat-square&logo=cisco&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/IPS_·_ACL-0D1117?style=flat-square&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/RADIUS_·_802.1X-0D1117?style=flat-square&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/PKI_·_LDAP-0D1117?style=flat-square&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/IPsec_VPN-0D1117?style=flat-square&logoColor=00FF9C" />
+<img src="https://img.shields.io/badge/Nmap-0D1117?style=flat-square&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Wireshark-0D1117?style=flat-square&logo=wireshark&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Metasploit-0D1117?style=flat-square&logo=metasploit&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Burp_Suite-0D1117?style=flat-square&logo=burpsuite&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Nessus-0D1117?style=flat-square&logo=tenable&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Hydra-0D1117?style=flat-square&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/BloodHound-0D1117?style=flat-square&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Responder-0D1117?style=flat-square&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/CrackMapExec-0D1117?style=flat-square&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Cisco_ASA-0D1117?style=flat-square&logo=cisco&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/IPS_·_ACL-0D1117?style=flat-square&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/RADIUS_·_802.1X-0D1117?style=flat-square&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/PKI_·_LDAP-0D1117?style=flat-square&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/IPsec_VPN-0D1117?style=flat-square&logoColor=8B5CF6" />
 
 **🌐 Networking**
 <br/>
@@ -105,34 +105,34 @@ const youssef = {
 
 **☁️ Cloud, DevOps & SDN**
 <br/>
-<img src="https://img.shields.io/badge/Microsoft_Azure-0D1117?style=flat-square&logo=microsoftazure&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Docker_Compose-0D1117?style=flat-square&logo=docker&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Ryu_SDN-0D1117?style=flat-square&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Open_vSwitch_·_VXLAN-0D1117?style=flat-square&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Incus-0D1117?style=flat-square&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Tailscale-0D1117?style=flat-square&logo=tailscale&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Cloudflare_Tunnel-0D1117?style=flat-square&logo=cloudflare&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/M365_Copilot-0D1117?style=flat-square&logo=microsoft&logoColor=00D4FF" />
+<img src="https://img.shields.io/badge/Microsoft_Azure-0D1117?style=flat-square&logo=microsoftazure&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/Docker_Compose-0D1117?style=flat-square&logo=docker&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/Ryu_SDN-0D1117?style=flat-square&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/Open_vSwitch_·_VXLAN-0D1117?style=flat-square&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/Incus-0D1117?style=flat-square&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/Tailscale-0D1117?style=flat-square&logo=tailscale&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/Cloudflare_Tunnel-0D1117?style=flat-square&logo=cloudflare&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/M365_Copilot-0D1117?style=flat-square&logo=microsoft&logoColor=A5B4FC" />
 
 **📊 Data**
 <br/>
-<img src="https://img.shields.io/badge/Hadoop-0D1117?style=flat-square&logo=apachehadoop&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Spark_·_PySpark-0D1117?style=flat-square&logo=apachespark&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Hive-0D1117?style=flat-square&logo=apachehive&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Cassandra-0D1117?style=flat-square&logo=apachecassandra&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/scikit--learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=00D4FF" />
+<img src="https://img.shields.io/badge/Hadoop-0D1117?style=flat-square&logo=apachehadoop&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/Spark_·_PySpark-0D1117?style=flat-square&logo=apachespark&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/Hive-0D1117?style=flat-square&logo=apachehive&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/Cassandra-0D1117?style=flat-square&logo=apachecassandra&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=A5B4FC" />
+<img src="https://img.shields.io/badge/scikit--learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=A5B4FC" />
 
 **💻 Dev & methods**
 <br/>
-<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Sockets_·_Multithreading-0D1117?style=flat-square&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Flask_·_FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Bash_·_PowerShell-0D1117?style=flat-square&logo=gnubash&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/UML-0D1117?style=flat-square&logoColor=00FF9C" />
-<img src="https://img.shields.io/badge/Agile_·_Scrum-0D1117?style=flat-square&logo=jira&logoColor=00FF9C" />
+<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Sockets_·_Multithreading-0D1117?style=flat-square&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Flask_·_FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Bash_·_PowerShell-0D1117?style=flat-square&logo=gnubash&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/UML-0D1117?style=flat-square&logoColor=8B5CF6" />
+<img src="https://img.shields.io/badge/Agile_·_Scrum-0D1117?style=flat-square&logo=jira&logoColor=8B5CF6" />
 
 ---
 
@@ -165,7 +165,7 @@ const youssef = {
 ### 🛡️ Security Lab Simulations
 13 interactive security labs in the browser: router hardening, Nmap/Nessus audit, PKI, OpenLDAP, IPsec VPN, RADIUS, 802.1X, HSRP, ACLs, IPS, Cisco ASA.
 
-<a href="https://youssefbelghith27.github.io/security-tp-simulations/"><img src="https://img.shields.io/badge/▶_Live_Demo-00FF9C?style=flat-square&labelColor=0D1117" /></a>
+<a href="https://youssefbelghith27.github.io/security-tp-simulations/"><img src="https://img.shields.io/badge/▶_Live_Demo-8B5CF6?style=flat-square&labelColor=0D1117" /></a>
 <a href="https://github.com/YoussefBelghith27/security-tp-simulations"><img src="https://img.shields.io/badge/Code-1F6FEB?style=flat-square&logo=github&labelColor=0D1117" /></a>
 
 </td>
@@ -174,7 +174,7 @@ const youssef = {
 ### 🔍 NetworkScanner
 Python network scanner built from scratch: TCP/UDP sockets, multithreaded port scanning, service detection, python-nmap integration and timestamped scan logs.
 
-<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00FF9C" /> <img src="https://img.shields.io/badge/Nmap-0D1117?style=flat-square&logoColor=00FF9C" />
+<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=8B5CF6" /> <img src="https://img.shields.io/badge/Nmap-0D1117?style=flat-square&logoColor=8B5CF6" />
 <a href="https://github.com/YoussefBelghith27/NetworkScanner"><img src="https://img.shields.io/badge/Code-1F6FEB?style=flat-square&logo=github&labelColor=0D1117" /></a>
 
 </td>
@@ -211,7 +211,7 @@ Enterprise infrastructure built during my Tunisie Telecom internship: Active Dir
 ### 🌐 WAN Lab Simulations
 10 WAN labs (MPLS, MPLS VPN, NAT, IPsec, Frame Relay…) where you type real IOS commands and get a lab report.
 
-<a href="https://youssefbelghith27.github.io/wan-tp-simulations/"><img src="https://img.shields.io/badge/▶_Live_Demo-00FF9C?style=flat-square&labelColor=0D1117" /></a>
+<a href="https://youssefbelghith27.github.io/wan-tp-simulations/"><img src="https://img.shields.io/badge/▶_Live_Demo-8B5CF6?style=flat-square&labelColor=0D1117" /></a>
 <a href="https://github.com/YoussefBelghith27/wan-tp-simulations"><img src="https://img.shields.io/badge/Code-1F6FEB?style=flat-square&logo=github&labelColor=0D1117" /></a>
 
 </td>
@@ -222,7 +222,7 @@ Enterprise infrastructure built during my Tunisie Telecom internship: Active Dir
 ### 🗄️ Big Data Lab Simulations
 Step-by-step simulations of NoSQL & Big Data labs: MongoDB (replication, sharding), Cassandra, Hadoop.
 
-<a href="https://youssefbelghith27.github.io/bigdata-tp-simulations/"><img src="https://img.shields.io/badge/▶_Live_Demo-00FF9C?style=flat-square&labelColor=0D1117" /></a>
+<a href="https://youssefbelghith27.github.io/bigdata-tp-simulations/"><img src="https://img.shields.io/badge/▶_Live_Demo-8B5CF6?style=flat-square&labelColor=0D1117" /></a>
 <a href="https://github.com/YoussefBelghith27/bigdata-tp-simulations"><img src="https://img.shields.io/badge/Code-1F6FEB?style=flat-square&logo=github&labelColor=0D1117" /></a>
 
 </td>
@@ -241,8 +241,8 @@ Step-by-step simulations of NoSQL & Big Data labs: MongoDB (replication, shardin
 <p>
   <img src="https://img.shields.io/badge/Cisco-Networking_Basics-1F6FEB?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0D1117" />
   <img src="https://img.shields.io/badge/Microsoft-AB--900-1F6FEB?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Cisco-CCNA_1_(in_progress)-00FF9C?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Cisco-Intro_to_Cybersecurity_(in_progress)-00FF9C?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Cisco-CCNA_1_(in_progress)-8B5CF6?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Cisco-Intro_to_Cybersecurity_(in_progress)-8B5CF6?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0D1117" />
 </p>
 
 ---
@@ -250,11 +250,11 @@ Step-by-step simulations of NoSQL & Big Data labs: MongoDB (replication, shardin
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefBelghith27&layout=compact&hide_border=true&bg_color=0D1117&title_color=1F6FEB&text_color=C9D1D9&langs_count=6" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefBelghith27&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=6" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YoussefBelghith27&hide_border=true&background=0D1117&ring=1F6FEB&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=1F6FEB&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=YoussefBelghith27&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=818CF8&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
 </p>
 
 <p align="center">
@@ -265,5 +265,5 @@ Step-by-step simulations of NoSQL & Big Data labs: MongoDB (replication, shardin
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:00FF9C&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,55:2E1065,100:05070D&height=110&section=footer" />
 </p>
