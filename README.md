@@ -9,10 +9,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YoussefBelghith27&style=for-the-badge&color=1F6FEB&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
-
 ---
 
 ## 🎯 About Me
