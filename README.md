@@ -235,10 +235,6 @@ Step-by-step simulations of NoSQL & Big Data labs: MongoDB (replication, shardin
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YoussefBelghith27&bg_color=0D1117&color=00FF9C&line=1F6FEB&point=00D4FF&area=true&area_color=1F6FEB&hide_border=true&title_color=1F6FEB&custom_title=Contribution%20Graph" alt="Activity graph" />
-</p>
-
-<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefBelghith27&layout=compact&hide_border=true&bg_color=0D1117&title_color=1F6FEB&text_color=C9D1D9&langs_count=6" alt="Top languages" />
 </p>
 
