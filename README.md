@@ -61,7 +61,6 @@ const youssef = {
 <p align="center">
   <a href="https://www.linkedin.com/in/youssef-belghith-"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=1F6FEB" alt="LinkedIn" /></a>
   <a href="mailto:youssefbelghith752@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF9C" alt="Email" /></a>
-  <a href="https://youssefbelghith27.github.io/security-tp-simulations/"><img src="https://img.shields.io/badge/Live_Demos-0D1117?style=for-the-badge&logo=githubpages&logoColor=00D4FF" alt="Live demos" /></a>
   <a href="https://github.com/YoussefBelghith27"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF9C" alt="GitHub" /></a>
 </p>
 
