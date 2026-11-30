@@ -114,17 +114,6 @@ const youssef = {
 <img src="https://img.shields.io/badge/Cloudflare_Tunnel-0D1117?style=flat-square&logo=cloudflare&logoColor=00D4FF" />
 <img src="https://img.shields.io/badge/M365_Copilot-0D1117?style=flat-square&logo=microsoft&logoColor=00D4FF" />
 
-**📡 IoT & Data Center**
-<br/>
-<img src="https://img.shields.io/badge/MQTT-0D1117?style=flat-square&logo=mqtt&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/CoAP-0D1117?style=flat-square&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/LoRaWAN-0D1117?style=flat-square&logo=lora&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Sigfox_·_NB--IoT-0D1117?style=flat-square&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/6LoWPAN_·_Zigbee_·_BLE-0D1117?style=flat-square&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/oneM2M-0D1117?style=flat-square&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Raspberry_Pi_·_Arduino-0D1117?style=flat-square&logo=raspberrypi&logoColor=00D4FF" />
-<img src="https://img.shields.io/badge/Data_Center_·_SDDC-0D1117?style=flat-square&logoColor=00D4FF" />
-
 **📊 Data**
 <br/>
 <img src="https://img.shields.io/badge/Hadoop-0D1117?style=flat-square&logo=apachehadoop&logoColor=00D4FF" />
@@ -144,6 +133,26 @@ const youssef = {
 <img src="https://img.shields.io/badge/Bash_·_PowerShell-0D1117?style=flat-square&logo=gnubash&logoColor=00FF9C" />
 <img src="https://img.shields.io/badge/UML-0D1117?style=flat-square&logoColor=00FF9C" />
 <img src="https://img.shields.io/badge/Agile_·_Scrum-0D1117?style=flat-square&logo=jira&logoColor=00FF9C" />
+
+---
+
+## 📚 Knowledge
+
+<table>
+<tr><th align="left">Domain</th><th align="left">Key concepts</th></tr>
+<tr><td>🛡️ <b>Network & System Security</b></td><td>Hardening, AAA (RADIUS / 802.1X), ACLs, IPS, firewalls (ASA), PKI, LDAP, IPsec VPN, vulnerability assessment</td></tr>
+<tr><td>🌐 <b>IP Routing & IPv6</b></td><td>Static routing, RIPv2, EIGRP, OSPFv2 (single & multi-area), IPv6 addressing, SLAAC, ICMPv6 / NDP, RIPng, OSPFv3, IPv4→IPv6 transition</td></tr>
+<tr><td>📶 <b>WAN Technologies</b></td><td>MPLS, MPLS VPN (L3VPN), NAT, IPsec, Frame Relay, data encapsulation</td></tr>
+<tr><td>🖥️ <b>Network Services</b></td><td>DHCP, DNS, HTTP / Apache, FTP, NFS, SNMPv3, load balancing & high availability</td></tr>
+<tr><td>☁️ <b>Cloud Computing</b></td><td>IaaS / PaaS, Azure (VM, VNet, Blob, Web App, ACI), virtualization, containers, generative AI & agents (M365 Copilot)</td></tr>
+<tr><td>🏢 <b>Data Center</b></td><td>Data center fundamentals & architectures, SDDC (software-defined data center)</td></tr>
+<tr><td>🔀 <b>SDN</b></td><td>Control / data plane separation, OpenFlow, Ryu, Open vSwitch, VXLAN overlays</td></tr>
+<tr><td>📡 <b>Internet of Things</b></td><td>IoT / M2M architecture, oneM2M, LoRaWAN, Sigfox, NB-IoT, 6LoWPAN, Zigbee, BLE, MQTT, CoAP</td></tr>
+<tr><td>📊 <b>Big Data & NoSQL</b></td><td>Hadoop ecosystem, Spark / PySpark, Hive, MongoDB (replication, sharding), Cassandra, SQL→NoSQL migration</td></tr>
+<tr><td>⛏️ <b>Data Mining & BI</b></td><td>Data preparation, classification, clustering, business intelligence</td></tr>
+<tr><td>🗄️ <b>Database Administration</b></td><td>Oracle architecture, instances, tablespaces, redo logs, users / roles / privileges, backup & restore</td></tr>
+<tr><td>📐 <b>Software Modeling & Management</b></td><td>UML (activity, state, component, deployment diagrams), Agile / Scrum</td></tr>
+</table>
 
 ---
 
