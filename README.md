@@ -191,16 +191,11 @@ Step-by-step simulations of NoSQL & Big Data labs: MongoDB (replication, shardin
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YoussefBelghith27&show_icons=true&hide_border=true&bg_color=0D1117&title_color=1F6FEB&icon_color=00FF9C&text_color=C9D1D9&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefBelghith27&layout=compact&hide_border=true&bg_color=0D1117&title_color=1F6FEB&text_color=C9D1D9&langs_count=6" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefBelghith27&layout=compact&hide_border=true&bg_color=0D1117&title_color=1F6FEB&text_color=C9D1D9&langs_count=6" alt="Top languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=YoussefBelghith27&hide_border=true&background=0D1117&ring=1F6FEB&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=1F6FEB&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YoussefBelghith27&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
 </p>
 
 <p align="center">
