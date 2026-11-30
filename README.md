@@ -1,6 +1,6 @@
 <!-- ═══════════════════════  BANNER  ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,100:1F6FEB&height=180&section=header&text=Youssef%20Belghith&fontSize=48&fontColor=0D1117&fontAlignY=35&desc=Network%20%26%20Security%20Engineer&descAlignY=58&descSize=20" alt="Youssef Belghith banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,100:1F6FEB&height=180&section=header&text=Youssef%20Belghith&fontSize=50&fontColor=0D1117&fontAlignY=38" alt="Youssef Belghith banner" />
 </p>
 
 <p align="center">
