@@ -48,14 +48,23 @@ status:    🟢 Looking for a 4-month PFE internship starting February 2027
 </td>
 <td width="50%" valign="top">
 
+### 🔍 NetworkScanner
+Python network scanner built from scratch: TCP/UDP sockets, multithreaded port scanning, service detection, python-nmap integration and timestamped scan logs.
+
+<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00FF9C" /> <img src="https://img.shields.io/badge/Nmap-0D1117?style=flat-square&logoColor=00FF9C" />
+<a href="https://github.com/YoussefBelghith27/NetworkScanner"><img src="https://img.shields.io/badge/Code-1F6FEB?style=flat-square&logo=github&labelColor=0D1117" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 📡 Big Data Security Logs (SOC)
 Big Data pipeline to collect and analyse security logs and surface suspicious activity — a SOC use case.
 
 <a href="https://github.com/YoussefBelghith27/projet-bigdata-logs-securite"><img src="https://img.shields.io/badge/Code-1F6FEB?style=flat-square&logo=github&labelColor=0D1117" /></a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### ☁️ SDN Mini-Cloud
@@ -64,6 +73,8 @@ Programmable cloud lab: Ryu SDN controller with firewall rules, Open vSwitch, VX
 <a href="https://github.com/YoussefBelghith27/sdn-project"><img src="https://img.shields.io/badge/Code-1F6FEB?style=flat-square&logo=github&labelColor=0D1117" /></a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🏢 High-Availability Infrastructure
@@ -72,8 +83,6 @@ Enterprise infrastructure built during my Tunisie Telecom internship: Active Dir
 <a href="https://github.com/YoussefBelghith27/ha-infrastructure"><img src="https://img.shields.io/badge/Code-1F6FEB?style=flat-square&logo=github&labelColor=0D1117" /></a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🌐 WAN Lab Simulations
@@ -83,7 +92,9 @@ Enterprise infrastructure built during my Tunisie Telecom internship: Active Dir
 <a href="https://github.com/YoussefBelghith27/wan-tp-simulations"><img src="https://img.shields.io/badge/Code-1F6FEB?style=flat-square&logo=github&labelColor=0D1117" /></a>
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top" align="center">
 
 ### 🗄️ Big Data Lab Simulations
 Step-by-step simulations of NoSQL & Big Data labs: MongoDB (replication, sharding), Cassandra, Hadoop.
@@ -97,7 +108,6 @@ Step-by-step simulations of NoSQL & Big Data labs: MongoDB (replication, shardin
 
 <p align="center">
   <b>More:</b>
-  <a href="https://github.com/YoussefBelghith27/NetworkScanner">🔍 NetworkScanner</a> — multithreaded Python port & service scanner ·
   <a href="https://github.com/YoussefBelghith27/cabinet-management">🗂️ cabinet-management</a> — management web app
 </p>
 
